@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+/dist/
+/.guitar-dist-*/
+/.guitar-image-sample/
+/assets/scores/*-bv*/

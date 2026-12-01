@@ -1,0 +1,9165 @@
+{
+  "id": "asa-no-hikari",
+  "meta": {
+    "title": "朝の光を感じて（感受晨光）",
+    "subtitle": "岸部真明 · 元子弹吉他教学 (BV16a411k7W8) · 特殊调弦 C G D G A D",
+    "videoUrl": "https://www.bilibili.com/video/BV16a411k7W8/",
+    "scoreUrl": "https://www.bilibili.com/read/cv14916232",
+    "difficultyStars": 2,
+    "difficultyLabel": "★★",
+    "bpm": 80,
+    "tuningName": "C G D G A D",
+    "playKey": "C",
+    "halfStepDown": false,
+    "capo": 3,
+    "defaultHalfStepDown": false,
+    "defaultCapo": 3,
+    "maxCapoChoice": 9,
+    "fretCount": 8,
+    "inlayFrets": [
+      3,
+      5,
+      7
+    ],
+    "strings": [
+      {
+        "string": 1,
+        "label": "1弦(D)",
+        "standardMidi": 62
+      },
+      {
+        "string": 2,
+        "label": "2弦(A)",
+        "standardMidi": 57
+      },
+      {
+        "string": 3,
+        "label": "3弦(G)",
+        "standardMidi": 55
+      },
+      {
+        "string": 4,
+        "label": "4弦(D)",
+        "standardMidi": 50
+      },
+      {
+        "string": 5,
+        "label": "5弦(G)",
+        "standardMidi": 43
+      },
+      {
+        "string": 6,
+        "label": "6弦(C)",
+        "standardMidi": 36
+      }
+    ],
+    "measuresPerRow": 2,
+    "defaultMeasure": 7
+  },
+  "fingerColors": {
+    "大": "#7c3aed",
+    "食": "#2563eb",
+    "中": "#059669",
+    "无": "#d97706",
+    "小": "#dc2626"
+  },
+  "measures": [
+    {
+      "id": 1,
+      "section": "Intro",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "section": "Intro",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "section": "Intro",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "section": "Intro",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "section": "Intro",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Cadd9/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "section": "Intro",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gmaj7"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gmaj7"
+        },
+        {
+          "beat": 3,
+          "name": "Cadd9/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gmaj7"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "to": 2,
+                "tech": "h"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "食",
+              "active": true,
+              "to": 4,
+              "tech": "s"
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "finger": "食",
+                "to": 4,
+                "tech": "s"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "section": "B",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "section": "B",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "section": "B",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "section": "B",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "section": "B",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "section": "B",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "section": "B",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "section": "B",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        },
+        {
+          "beat": 3,
+          "name": "Am7/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "section": "C",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "section": "C",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.5)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 5,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "section": "C",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "section": "C",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "section": "C",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "section": "C",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.5)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 5,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "section": "C",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "section": "C",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "section": "D",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "section": "D",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "to": 2,
+                "tech": "h"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "section": "D",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "section": "D",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true,
+              "to": 4,
+              "tech": "s"
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食",
+                "to": 4,
+                "tech": "s"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "section": "D",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "section": "D",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "to": 2,
+                "tech": "h"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "section": "D",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "section": "D",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (to Coda)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "section": "A2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gmaj7"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "section": "A2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gmaj7"
+        },
+        {
+          "beat": 3,
+          "name": "Cadd9/G"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "section": "A2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gmaj7"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": "无"
+              },
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "to": 2,
+                "tech": "h"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "section": "A2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "section": "A2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "section": "A2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "section": "A2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "section": "A2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "section": "Coda",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "to": 2,
+                "tech": "h"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "to": 2,
+                "tech": "h"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true,
+              "to": 4,
+              "tech": "s"
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食",
+                "to": 4,
+                "tech": "s"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "to": 2,
+                "tech": "h"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (to Coda)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "section": "Ending",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "section": "Ending",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "section": "Ending",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.5)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 5,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "section": "Ending",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "section": "Ending",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "section": "Ending",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.7)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 7,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "section": "Ending",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Harm.5)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 5,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": "无"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "section": "Ending",
+      "chords": [
+        {
+          "beat": 1,
+          "name": "Gadd9 (Fine)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 5,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "食"
+              },
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": []
+        }
+      ]
+    }
+  ]
+}

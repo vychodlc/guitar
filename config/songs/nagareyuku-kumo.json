@@ -1,0 +1,7348 @@
+{
+  "id": "nagareyuku-kumo",
+  "meta": {
+    "title": "流れ行く云（流行的云）",
+    "subtitle": "岸部真明 · 元子弹吉他教学 (BV1Db41137nr) · 特殊调弦 C G D G A D",
+    "videoUrl": "https://www.bilibili.com/video/BV1Db41137nr/",
+    "scoreUrl": "https://www.bilibili.com/read/cv2603484",
+    "difficultyStars": 2,
+    "difficultyLabel": "★★",
+    "scorePages": [
+      "assets/clouds/score_page_01.jpg",
+      "assets/clouds/score_page_02.jpg"
+    ],
+    "roadmap": "视奏顺序：1→38 ➔ 15→38 ➔ 15→24 ➔ 39→50 (结束)",
+    "bpm": 72,
+    "tuningName": "C G D G A D",
+    "playKey": "G",
+    "halfStepDown": false,
+    "capo": 9,
+    "defaultHalfStepDown": false,
+    "defaultCapo": 9,
+    "maxCapoChoice": 9,
+    "fretCount": 8,
+    "inlayFrets": [
+      3,
+      5,
+      7
+    ],
+    "strings": [
+      {
+        "string": 1,
+        "label": "1弦(D)",
+        "standardMidi": 62
+      },
+      {
+        "string": 2,
+        "label": "2弦(A)",
+        "standardMidi": 57
+      },
+      {
+        "string": 3,
+        "label": "3弦(G)",
+        "standardMidi": 55
+      },
+      {
+        "string": 4,
+        "label": "4弦(D)",
+        "standardMidi": 50
+      },
+      {
+        "string": 5,
+        "label": "5弦(G)",
+        "standardMidi": 43
+      },
+      {
+        "string": 6,
+        "label": "6弦(C)",
+        "standardMidi": 36
+      }
+    ],
+    "measuresPerRow": 2,
+    "defaultMeasure": 2
+  },
+  "fingerColors": {
+    "大": "#7c3aed",
+    "食": "#2563eb",
+    "中": "#059669",
+    "无": "#d97706",
+    "小": "#dc2626"
+  },
+  "measures": [
+    {
+      "id": 1,
+      "section": "Intro",
+      "chords": [
+        {
+          "beat": 3,
+          "name": "Pickup"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "section": "A",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "G"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "G"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "left": "小"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "left": "小",
+                "tie": true
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "left": "小"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "G"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "G"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "section": "B",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Gmaj7"
+        },
+        {
+          "beat": 2,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Asus4/F♯"
+        },
+        {
+          "beat": 2,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Gmaj7"
+        },
+        {
+          "beat": 2,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Gmaj7"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 3,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 3,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "left": "无",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tech": "h"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "left": "中"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "section": "C",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 3,
+              "finger": "中",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "left": "中"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 3,
+              "finger": "中",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 3,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "left": "无"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tech": "hp",
+                "to": 2,
+                "to2": 0
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "section": "D",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食",
+                "tie": true
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 1,
+              "fret": 5,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "left": "小"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食",
+                "tie": true
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "中",
+              "active": true
+            },
+            {
+              "string": 1,
+              "fret": 5,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "left": "小"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2 (to Coda)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "section": "A2",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "G"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "G"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "left": "小"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "left": "小",
+                "tie": true
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 4,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "left": "小"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "G"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "G"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "section": "B2",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Gmaj7"
+        },
+        {
+          "beat": 2,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tech": "hp",
+                "to": 2,
+                "to2": 0
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Asus4/F♯"
+        },
+        {
+          "beat": 2,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Gmaj7"
+        },
+        {
+          "beat": 2,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tech": "hp",
+                "to": 2,
+                "to2": 0
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Gmaj7 (跳回15小节)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "left": "中"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            },
+            {
+              "string": 3,
+              "fret": 3,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tech": "hp",
+                "to": 2,
+                "to2": 0
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "left": "无",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 2,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tech": "h"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "left": "中"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "section": "Coda",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Coda"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "section": "D2",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食",
+                "tie": true
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 1,
+              "fret": 5,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "left": "小"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        },
+        {
+          "beat": 2,
+          "name": "Asus4/F♯"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食",
+                "tie": true
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Em7/B"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 4,
+                "left": "无"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 5,
+              "fret": 4,
+              "finger": "无",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 6,
+              "fret": 4,
+              "finger": "中",
+              "active": true
+            },
+            {
+              "string": 1,
+              "fret": 5,
+              "finger": "小",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "left": "小"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 1,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [
+            {
+              "string": 3,
+              "fret": 2,
+              "finger": "中",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 2,
+                "left": "中"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "left": "食"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "left": "食"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [
+            {
+              "string": 5,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 4,
+              "fret": 2,
+              "finger": "食",
+              "active": false
+            },
+            {
+              "string": 3,
+              "fret": 4,
+              "finger": "无",
+              "active": true
+            }
+          ],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 4,
+                "left": "无"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "section": "Ending",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Ending · Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "Csus2"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "section": "",
+      "chords": [
+        {
+          "beat": 0,
+          "name": "G (Fine)"
+        }
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "left": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "left": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": []
+        }
+      ]
+    }
+  ]
+}

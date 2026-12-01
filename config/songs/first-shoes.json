@@ -1,0 +1,6789 @@
+{
+  "id": "first-shoes",
+  "meta": {
+    "title": "First Shoes",
+    "subtitle": "小松原俊 · 元子弹吉他教学 (BV1f4411j7MP) · 特殊调弦 D A D F♯ B D · Swing",
+    "videoUrl": "https://www.bilibili.com/video/BV1f4411j7MP/",
+    "scoreUrl": "https://www.bilibili.com/read/cv3236711",
+    "difficultyStars": 2,
+    "difficultyLabel": "★★",
+    "bpm": null,
+    "tempoMarking": "Swing；原谱未标具体 BPM",
+    "swing": true,
+    "timeSignature": "4/4",
+    "tuningName": "D A D F♯ B D",
+    "playKey": "D",
+    "concertKey": "E",
+    "halfStepDown": false,
+    "capo": 2,
+    "defaultHalfStepDown": false,
+    "defaultCapo": 2,
+    "maxCapoChoice": 9,
+    "fretCount": 13,
+    "inlayFrets": [
+      3,
+      5,
+      7,
+      9,
+      12
+    ],
+    "strings": [
+      {
+        "string": 1,
+        "label": "1弦(D)",
+        "standardMidi": 62
+      },
+      {
+        "string": 2,
+        "label": "2弦(B)",
+        "standardMidi": 59
+      },
+      {
+        "string": 3,
+        "label": "3弦(F♯)",
+        "standardMidi": 54
+      },
+      {
+        "string": 4,
+        "label": "4弦(D)",
+        "standardMidi": 50
+      },
+      {
+        "string": 5,
+        "label": "5弦(A)",
+        "standardMidi": 45
+      },
+      {
+        "string": 6,
+        "label": "6弦(D)",
+        "standardMidi": 38
+      }
+    ],
+    "measuresPerRow": 2,
+    "defaultMeasure": 5,
+    "sourcePages": [
+      "assets/scores/first-shoes/score_page_01.jpg",
+      "assets/scores/first-shoes/score_page_02.jpg",
+      "assets/scores/first-shoes/score_page_03.jpg",
+      "assets/scores/first-shoes/score_page_04.jpg"
+    ],
+    "transcriptionStatus": "initial-from-score-with-rhythm-approximation",
+    "transcriptionNotes": "共68小节；当前第1~4张均为TAB（封面已清理）。M1-M3多声部时值按事件网格近似对齐；其余持续低音也只记录适配网格的发声点。X打击未写成音高音符；原谱未给具体BPM、和弦名或左手指法，故bpm=None、chords为空，按品音符finger留空；60 BPM仅为导出与练习默认值，Swing律动尚未映射为AlphaTab播放参数。"
+  },
+  "fingerColors": {
+    "大": "#7c3aed",
+    "食": "#2563eb",
+    "中": "#059669",
+    "无": "#d97706",
+    "小": "#dc2626"
+  },
+  "measures": [
+    {
+      "id": 1,
+      "section": "Intro",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "section": "Intro",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 4,
+                "finger": "",
+                "to": 5,
+                "tech": "s"
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": "",
+                "to": 5,
+                "tech": "s"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 6,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "section": "Intro",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": "",
+                "to": 7,
+                "tech": "s"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 5,
+                "tech": "p"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": "",
+                "to": 6,
+                "tech": "s"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 6,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "section": "Intro",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 1,
+                "finger": "",
+                "tech": "g"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "section": "A",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 4,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "section": "A",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "section": "A",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "section": "A",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "section": "A",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 4,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "section": "A",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "s"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "section": "A",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "section": "A",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": "",
+                "to": 1,
+                "tech": "s"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "section": "A2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 4,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "section": "A2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "section": "A2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "section": "A2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "section": "A2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 4,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "section": "A2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "section": "A2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "section": "A2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "",
+                "to": 3,
+                "tech": "s"
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "s"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "section": "B",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "",
+                "tie": true
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": "",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "s"
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "s"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "section": "B",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "section": "B",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 6,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "section": "B",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": "",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 1,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "",
+                "to": 3,
+                "tech": "s"
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "s"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "section": "B",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "",
+                "tie": true
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": "",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "s"
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "s"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "section": "B",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "section": "B",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 6,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "section": "B",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": "",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 1,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "section": "Inter",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 5,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "section": "Inter",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": "",
+                "tie": true,
+                "to": 0,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 6,
+                "fret": 6,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 6,
+                "fret": 6,
+                "finger": "",
+                "tech": "g"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "section": "Inter",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 6,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "section": "Inter",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": "",
+                "to": 4,
+                "tech": "s"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 1,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "section": "A3",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 4,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "section": "A3",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "section": "A3",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "section": "A3",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "section": "A3",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 4,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "section": "A3",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "s"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "section": "A3",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "section": "A3",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tech": "Ras"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tech": "Ras"
+              },
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": "",
+                "tech": "Ras"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "",
+                "tech": "Ras"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空",
+                "tech": "Ras"
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空",
+                "tech": "Ras"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "section": "C",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 12,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 10,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 9,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "section": "C",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 9,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 10,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 10,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 9,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 10,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 12,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 9,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 10,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 12,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "section": "C",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 6,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "",
+                "tech": "g"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "",
+                "tech": "g"
+              },
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": "",
+                "tech": "g"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "section": "C",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "section": "C",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 9,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": "",
+                "to": 5,
+                "tech": "s"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": "",
+                "to": 7,
+                "tech": "s"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "section": "C",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 8,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 8,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 9,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "section": "C",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 9,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": "",
+                "to": 5,
+                "tech": "s"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": "",
+                "to": 7,
+                "tech": "s"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "section": "C",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 8,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 8,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 9,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 8,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 8,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "section": "A4",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 4,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "section": "A4",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "section": "A4",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "section": "A4",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "section": "A4",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 4,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "section": "A4",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "s"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "section": "A4",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "section": "A4",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": "",
+                "to": 1,
+                "tech": "s"
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "section": "A5",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "section": "A5",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "section": "A5",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 2,
+                "fret": 1,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "section": "A5",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tie": true,
+                "to": 2,
+                "tech": "h"
+              },
+              {
+                "string": 3,
+                "fret": 1,
+                "finger": "",
+                "tie": true
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": "",
+                "tie": true
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "section": "A5",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": "",
+                "to": 4,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "section": "A5",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 3,
+                "finger": "",
+                "to": 2,
+                "tech": "p"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "section": "A5",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 4,
+                "fret": 2,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "section": "A5",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tech": "Ras"
+              },
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空",
+                "tech": "Ras"
+              },
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": "",
+                "tech": "Ras"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": "",
+                "tech": "Ras"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空",
+                "tech": "Ras"
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空",
+                "tech": "Ras"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [],
+            [
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "section": "C2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 5,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 12,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 10,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 9,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": []
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "section": "C2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 9,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 10,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 10,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 9,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 10,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 12,
+                "finger": ""
+              },
+              {
+                "string": 5,
+                "fret": 9,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 10,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 3,
+                "fret": 12,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "section": "C2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 7,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 5,
+                "finger": ""
+              },
+              {
+                "string": 6,
+                "fret": 6,
+                "finger": ""
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": []
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 4,
+                "finger": "",
+                "tech": "g"
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": "",
+                "tech": "g"
+              },
+              {
+                "string": 3,
+                "fret": 3,
+                "finger": "",
+                "tech": "g"
+              }
+            ],
+            [
+              {
+                "string": 1,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 2,
+                "fret": 2,
+                "finger": ""
+              },
+              {
+                "string": 3,
+                "fret": 1,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 5,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "section": "C2",
+      "chords": [],
+      "beats": [
+        {
+          "beat": 1,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 0,
+                "finger": "空",
+                "tie": true
+              },
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ],
+            [
+              {
+                "string": 2,
+                "fret": 3,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 2,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 2,
+                "fret": 0,
+                "finger": "空"
+              },
+              {
+                "string": 4,
+                "fret": 4,
+                "finger": ""
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 3,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 1,
+                "fret": 12,
+                "finger": "",
+                "harmonic": "nh"
+              },
+              {
+                "string": 3,
+                "fret": 12,
+                "finger": "",
+                "harmonic": "nh"
+              }
+            ]
+          ]
+        },
+        {
+          "beat": 4,
+          "fretboard": [],
+          "events": [
+            [
+              {
+                "string": 6,
+                "fret": 0,
+                "finger": "空"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
