@@ -337,7 +337,8 @@ html, body {
 }
 
 .at-cursor-beat {
-  background: rgba(64, 64, 255, 0.75);
+  /* 指针会正好落在音符头上，透明度越低越不挡谱；黄色小节高亮已经标出位置，这里只做细线提示 */
+  background: rgba(64, 64, 255, 0.3);
   width: 3px;
 }
 
